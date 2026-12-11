@@ -19,7 +19,6 @@
 
 </div>
 
-<!-- [Claude wrote this intro - rewrite it in your own voice] -->
 Over a decade in security: email threat analysis at Mimecast, Proofpoint and Cofense, then MDR and purple teaming on Microsoft Sentinel and Defender XDR. I build behavioural KQL detections and prove them against recorded attacker telemetry.
 
 # Minimum Truth Detection Framework
