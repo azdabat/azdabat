@@ -19,7 +19,7 @@
 
 </div>
 
-Over a decade in security: email threat analysis at Mimecast, Proofpoint and Cofense, then MDR and purple teaming on Microsoft Sentinel and Defender XDR. I build behavioural KQL detections and prove them against recorded attacker telemetry.
+I have spent many years in the industry: started with email and firewall security for a small company (Kerio Technologies) and then moved into email threat analysis at Mimecast, Proofpoint and Cofense (static and dynamic Mamlware analysis and Malware strain categorization was central to the role), then MDR and purple teaming on Microsoft Sentinel and Defender XDR. I build behavioural KQL detections and prove them against recorded attacker telemetry.
 
 # Minimum Truth Detection Framework
 
