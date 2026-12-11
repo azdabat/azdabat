@@ -92,7 +92,6 @@ Full framework and candidate rules: **[Minimum Truth Detection Framework](https:
 - **[MTDF-Detection-Tests](https://github.com/azdabat/MTDF-Detection-Tests)** - every rule is tested on each change against recorded Empire, Covenant and OTRF attacks, on an Azure Data Explorer engine in CI. Known blind spots are documented, not hidden. The pipeline also generates each tested rule as a Microsoft Sentinel analytics rule.
 - **[MTDF-Novel-Threats](https://github.com/azdabat/MTDF-Novel-Threats)** - emerging tradecraft (currently Node.js runtime abuse) emulated in my lab, captured as raw telemetry, and turned into tested detections.
 
-<!-- [Claude wrote this example - check it reads like you] -->
 **A principle, proved:** *noise is scored down, never excluded.* An earlier version of my LOLBin ingress rule suppressed any download with "ccmcache" or ".local" in its command line, so an attacker could hide by adding those strings to the URL. The rewrite scores on the parent process and the destination instead, and the [evasion tests](https://github.com/azdabat/MTDF-Detection-Tests/tree/main/detections/command_and_control/lolbin_ingress_transfer) prove it.
 
 ## Research
@@ -104,7 +103,6 @@ Full framework and candidate rules: **[Minimum Truth Detection Framework](https:
 
 ## How this work is built
 
-<!-- [Claude wrote this section - keep it only if every line is true] -->
 The detection logic and the framework are mine. I use AI to help scaffold rules and documentation; nothing counts until it passes tests against recorded attack telemetry. All telemetry comes from my own lab or public datasets, never from employer or client environments.
 
 ---
