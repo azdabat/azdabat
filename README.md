@@ -22,6 +22,26 @@
 <!-- [Claude wrote this intro - rewrite it in your own voice] -->
 Over a decade in security: email threat analysis at Mimecast, Proofpoint and Cofense, then MDR and purple teaming on Microsoft Sentinel and Defender XDR. I build behavioural KQL detections and prove them against recorded attacker telemetry.
 
+# Minimum Truth Detection Framework
+
+<div align="center">
+
+### Behavioural detection-as-code for Microsoft Defender XDR &amp; Sentinel
+
+**ADX-validated composite KQL · Cousin-Technique doctrine · full MITRE ATT&CK + ATLAS coverage**
+
+## ▶ &nbsp; [Open the Live Detection Coverage Matrix](https://azdabat.github.io/Minimum-Truth-Detection-Framework-ADX-Validated-Composite-Rules/MITRE-MATRIX.html) &nbsp; ◀
+
+*Interactive board — 14 attack-vector domains · 90+ behavioural-composite baseline primaries · every primary mapped to its full cousin substrate family*
+
+![Microsoft](https://img.shields.io/badge/Microsoft-Defender_XDR_%7C_Sentinel-0078D4)
+![KQL](https://img.shields.io/badge/KQL-ADX_Validated-238636)
+![MITRE](https://img.shields.io/badge/MITRE-ATT%26CK_%2B_ATLAS-da3633)
+![Doctrine](https://img.shields.io/badge/Doctrine-Cousin_Technique-7B2FBE)
+![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-8b949e)
+
+</div>
+
 ## The Minimum Truth Detection Framework
 
 > **Start with the minimum truth required for the attack to exist.**
