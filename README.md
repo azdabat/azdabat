@@ -43,6 +43,8 @@ I have spent many years in the industry: started with email and firewall securit
 
 ## The Minimum Truth Detection Framework
 
+**The Minimum truth framework came about through trial and error. I refused to consider myself s true threat detection specialist if I didn't understand the mechanics of true behavioural detection, as reactive KQL relied on gruelling static IOC's and did not give me the internalisation I needed when it came to truly understanding behavioural detection. The Minimum Truth Framework cam from the complete reductive reasoning I needed to internalized Threat Detection Engineering & behavioural detection. The framework became rule agnostic, and allowed me to breath a sigh of relief knowing that the scaffolding would itself carry the detection logic and that the syntax became the filler rather than the driver. This suited my own way of thinking & the reliance on detection logic, while syntax like KQL suddenly became less scary**  
+
 > **Start with the minimum truth required for the attack to exist.**
 >
 > Everything else is reinforcement - not dependency.
